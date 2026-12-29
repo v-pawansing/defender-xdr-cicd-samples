@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "sourceControlId": "0b457a77-0d74-6778-e00a-de735b12d122",
+  "trackedBranch": "main",
+  "lastObservedCommit": "21af1fbe0973f168251db8428f33befe9ed44ed0",
+  "lastAttemptRunId": "52504265201",
+  "lastSuccessfulRunId": "",
+  "pendingTemplates": [
+    {
+      "path": "Detections/AdFindUsage.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Detections/BulkShadowCopyDeletion.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Detections/CertutilDownloadAbuse.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Detections/EventLogClearingBurst.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Detections/InlineMshtaChildProcess.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Detections/ProcDumpLsass.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Workbooks/AttackSurfaceReduction.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Workbooks/EndpointActivity.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Workbooks/EndpointSensorHealth.bicep",
+      "lastAttemptRunId": "52504265201"
+    },
+    {
+      "path": "Workbooks/ScriptAndWmiActivity.bicep",
+      "lastAttemptRunId": "52504265201"
+    }
+  ]
+}
