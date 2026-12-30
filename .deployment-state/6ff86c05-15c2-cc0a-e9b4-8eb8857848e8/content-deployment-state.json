@@ -4,6 +4,6 @@
   "trackedBranch": "content-deployment-state",
   "lastObservedCommit": "69c6214d47c39f2a6ad77c8c09ff23b74717c254",
   "lastAttemptRunId": "52716778264",
-  "lastSuccessfulRunId": "",
+  "lastSuccessfulRunId": "52716778264",
   "pendingTemplates": []
 }
