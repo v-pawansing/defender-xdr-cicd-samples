@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "sourceControlId": "6ff86c05-15c2-cc0a-e9b4-8eb8857848e8",
+  "trackedBranch": "content-deployment-state",
+  "lastObservedCommit": "69c6214d47c39f2a6ad77c8c09ff23b74717c254",
+  "lastAttemptRunId": "52716778264",
+  "lastSuccessfulRunId": "",
+  "pendingTemplates": []
+}
